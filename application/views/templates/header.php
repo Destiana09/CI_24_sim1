@@ -1,0 +1,16 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Perpustakaan</title>
+
+        <link href=" <?= base_url('assets/vendor/fontwesome-free/
+        css/all.min.css'); ?>" rel="stylesheet">
+        <link href="<?= base_url('assets/css/sb-admin-2.mi.
+        css'); ?>" rel="stylesheet">
+
+    </head>
+<body id="page-top">
+    <div id="wrapper">
+
+        
